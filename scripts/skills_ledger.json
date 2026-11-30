@@ -1,12 +1,42 @@
 {
+  "ad-creative": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "agent-reach": {
     "first_seen": "2026-09-07",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "agents-sdk": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "ai-seo": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "animate-text": {
+    "first_seen": "2026-11-28",
     "authored": true,
     "date_basis": "birthtime"
   },
   "anti-slop": {
     "first_seen": "2026-07-03",
     "authored": true
+  },
+  "app-icon": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "app-store-screenshots": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
   },
   "blotato": {
     "first_seen": "2026-08-14",
@@ -25,6 +55,16 @@
   },
   "build-with-exa": {
     "first_seen": "2026-10-10",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "churn-prevention": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "claude-handoff": {
+    "first_seen": "2026-11-28",
     "authored": true,
     "date_basis": "birthtime"
   },
@@ -49,6 +89,31 @@
     "authored": true,
     "date_basis": "birthtime"
   },
+  "cloudflare": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "cloudflare-email-service": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "cloudflare-one": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "cloudflare-one-migrations": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "cold-email": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "collage-broll-explainers": {
     "first_seen": "2026-07-20",
     "authored": true
@@ -65,6 +130,21 @@
   },
   "constraint-first-product-design": {
     "first_seen": "2026-08-27",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "content-strategy": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "copy-editing": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "copywriting": {
+    "first_seen": "2026-11-28",
     "authored": true,
     "date_basis": "birthtime"
   },
@@ -113,6 +193,11 @@
     "authored": true,
     "date_basis": "birthtime"
   },
+  "durable-objects": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "faceless-explainer": {
     "first_seen": "2026-07-28",
     "authored": false
@@ -127,8 +212,18 @@
     "authored": false,
     "date_basis": "birthtime"
   },
+  "figma": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "find-logos": {
     "first_seen": "2026-08-16",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "find-skills": {
+    "first_seen": "2026-11-28",
     "authored": true,
     "date_basis": "birthtime"
   },
@@ -144,6 +239,11 @@
   "general-video": {
     "first_seen": "2026-07-28",
     "authored": false
+  },
+  "git-guardrails-claude-code": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
   },
   "google-devdocs-style": {
     "first_seen": "2026-08-18",
@@ -311,18 +411,43 @@
     "authored": true,
     "date_basis": "birthtime"
   },
+  "loop-me": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "managing-experiment-lifecycle": {
     "first_seen": "2026-08-28",
     "authored": false,
+    "date_basis": "birthtime"
+  },
+  "marketing-ideas": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "marketing-psychology": {
+    "first_seen": "2026-11-28",
+    "authored": true,
     "date_basis": "birthtime"
   },
   "media-use": {
     "first_seen": "2026-07-26",
     "authored": false
   },
+  "migrate-to-shoehorn": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "minimalist-ui": {
     "first_seen": "2026-09-04",
     "authored": false,
+    "date_basis": "birthtime"
+  },
+  "motion-design": {
+    "first_seen": "2026-11-28",
+    "authored": true,
     "date_basis": "birthtime"
   },
   "motion-graphics": {
@@ -355,9 +480,29 @@
     "first_seen": "2026-04-12",
     "authored": false
   },
+  "pp-archive-is": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "pp-digg": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "pp-granola": {
     "first_seen": "2026-06-30",
     "authored": false
+  },
+  "pp-mercury": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "pp-open-meteo": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
   },
   "pp-posthog": {
     "first_seen": "2026-09-04",
@@ -368,13 +513,38 @@
     "first_seen": "2026-07-29",
     "authored": false
   },
+  "pp-stripe": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "pp-weather-goat": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "pp-yahoo-finance": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "product-launch-video": {
     "first_seen": "2026-07-28",
     "authored": false
   },
+  "programmatic-seo": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "querying-posthog-data": {
     "first_seen": "2026-09-04",
     "authored": false,
+    "date_basis": "birthtime"
+  },
+  "railway": {
+    "first_seen": "2026-11-28",
+    "authored": true,
     "date_basis": "birthtime"
   },
   "redesign-existing-projects": {
@@ -384,6 +554,16 @@
   },
   "remix-site": {
     "first_seen": "2026-09-04",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "remotion-best-practices": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "remotion-to-hyperframes": {
+    "first_seen": "2026-11-28",
     "authored": true,
     "date_basis": "birthtime"
   },
@@ -398,6 +578,56 @@
   },
   "retro": {
     "first_seen": "2026-10-21",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "reverse-any-video": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "revops": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "sales-enablement": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "sandbox-migrate-to-next": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "sandbox-next": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "sandbox-stable": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "scaffold-exercises": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "scrapecreators-api": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "seo-audit": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "setup-pre-commit": {
+    "first_seen": "2026-11-28",
     "authored": true,
     "date_basis": "birthtime"
   },
@@ -419,6 +649,11 @@
     "first_seen": "2026-07-24",
     "authored": true
   },
+  "site-architecture": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "skills-dashboard-agent": {
     "first_seen": "2026-07-13",
     "authored": true
@@ -434,6 +669,11 @@
     "published_only": true,
     "date_basis": "last_edited"
   },
+  "slideshow": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "stardust": {
     "first_seen": "2026-06-23",
     "authored": true,
@@ -443,6 +683,11 @@
   "stitch-design-taste": {
     "first_seen": "2026-09-04",
     "authored": false,
+    "date_basis": "birthtime"
+  },
+  "style-sampling": {
+    "first_seen": "2026-11-28",
+    "authored": true,
     "date_basis": "birthtime"
   },
   "supadata": {
@@ -479,6 +724,11 @@
     "published_only": true,
     "date_basis": "last_edited"
   },
+  "turnstile-spin": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "tweet": {
     "first_seen": "2026-07-23",
     "authored": true
@@ -493,8 +743,43 @@
     "published_only": true,
     "date_basis": "last_edited"
   },
+  "web-perf": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
   "website-resources": {
     "first_seen": "2026-08-10",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "wizard": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "workers-best-practices": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "wrangler": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "writing-beats": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "writing-fragments": {
+    "first_seen": "2026-11-28",
+    "authored": true,
+    "date_basis": "birthtime"
+  },
+  "writing-shape": {
+    "first_seen": "2026-11-28",
     "authored": true,
     "date_basis": "birthtime"
   }
